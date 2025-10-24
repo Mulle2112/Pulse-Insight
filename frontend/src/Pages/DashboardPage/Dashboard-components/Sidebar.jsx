@@ -1,6 +1,6 @@
 
-import {  Radar, Bell, BarChart3, Activity, Archive, Radio,  Menu } from 'lucide-react';
-import { useEffect , useState } from 'react';
+import {  Radar, Bell, BarChart3, Activity, Archive, Radio,  Menu, Gauge } from 'lucide-react';
+import {  useState } from 'react';
 import {Link} from "react-router-dom"
 const Sidebar = ()=>{
       const [activeView, setActiveView] = useState('alerts');
@@ -33,6 +33,7 @@ const Sidebar = ()=>{
 
         <nav className="flex-1 p-4 space-y-2">
           {[
+            { id: 'dashboard', icon: Gauge, label: 'Dashboard', badge: stats.unread },
             { id: 'alerts', icon: Bell, label: 'Alerts', badge: stats.unread },
             { id: 'analytics', icon: BarChart3, label: 'Analytics' },
             { id: 'sources', icon: Radio, label: 'Sources' },
