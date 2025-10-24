@@ -3,12 +3,12 @@ import { useState } from "react";
 
 
 /// tthis hook to fetch all api endpoints from the backend ( param == api endpoint)
-export function useFetch({param}){
-    const [data , setData] = useState("");
-    const [loading , setLoading] = useState(false);
+export function useFetch(param , category){
+    const [data , setData] = useState(null);
+    const [loading , setLoading] = useState(true);
     const [error , setError] = useState(null);
 
-    const categ = "IT"
+    const categ = category;
     const fetchData = async()=>{
 
         try{
@@ -32,6 +32,6 @@ export function useFetch({param}){
     }
     useEffect(()=>{
         fetchData();
-    },[]);
+    },[param , category]);
     return {data , loading , error };
 }
