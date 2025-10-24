@@ -1,7 +1,7 @@
 
 import {  Radar, Bell, BarChart3, Activity, Archive, Radio,  Menu, Gauge } from 'lucide-react';
 import {  useState } from 'react';
-import {Link} from "react-router-dom"
+import {Link, useNavigate} from "react-router-dom"
 const Sidebar = ()=>{
       const [activeView, setActiveView] = useState('alerts');
      const [sidebarOpen, setSidebarOpen] = useState(true);
@@ -9,6 +9,8 @@ const Sidebar = ()=>{
        const stats = {
         urgent: 3,  /// replace this with real value
   };
+    const navigate = useNavigate();
+
     return (
      <aside className={`${sidebarOpen ? 'w-64' : 'w-20'} bg-slate-900 border-r border-slate-800 transition-all duration-300 flex flex-col`}>
         <div className="p-6 border-b border-slate-800 flex items-center justify-between">
@@ -33,15 +35,18 @@ const Sidebar = ()=>{
 
         <nav className="flex-1 p-4 space-y-2">
           {[
-            { id: 'dashboard', icon: Gauge, label: 'Dashboard', badge: stats.unread },
-            { id: 'alerts', icon: Bell, label: 'Alerts', badge: stats.unread },
+            { id: 'Reports', icon: Gauge, label: 'Dashboard', badge: stats.unread },
+            { id: 'Dashboard', icon: Bell, label: 'Alerts', badge: stats.unread },
             { id: 'analytics', icon: BarChart3, label: 'Analytics' },
             { id: 'sources', icon: Radio, label: 'Sources' },
             { id: 'archive', icon: Archive, label: 'Archive' }
           ].map(item => (
             <button
               key={item.id}
-              onClick={() => setActiveView(item.id)}
+              onClick={() => {
+                setActiveView(item.id)
+                navigate(`/${item.id}`);
+              }}
               className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg transition-all ${
                 activeView === item.id 
                   ? 'bg-purple-500/20 text-purple-400 border border-purple-500/30' 

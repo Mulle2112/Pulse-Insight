@@ -67,13 +67,13 @@ export default function Report() {
 
   // Sample data for charts
   const alertTrendData = [
-    { date: "Oct 17", alerts: 24, critical: 4, medium: 12, low: 8 },
-    { date: "Oct 18", alerts: 32, critical: 7, medium: 15, low: 10 },
-    { date: "Oct 19", alerts: 28, critical: 5, medium: 14, low: 9 },
-    { date: "Oct 20", alerts: 41, critical: 9, medium: 20, low: 12 },
-    { date: "Oct 21", alerts: 35, critical: 6, medium: 18, low: 11 },
-    { date: "Oct 22", alerts: 45, critical: 11, medium: 22, low: 12 },
-    { date: "Oct 23", alerts: 38, critical: 8, medium: 19, low: 11 },
+    { date: "Oct 17", play: 24, orange: 4, lyca: 12, low: 8 },
+    { date: "Oct 18", play: 32, orange: 7, lyca: 15, low: 10 },
+    { date: "Oct 19", play: 28, orange: 5, lyca: 14, low: 9 },
+    { date: "Oct 20", play: 41, orange: 9, lyca: 20, low: 12 },
+    { date: "Oct 21", play: 35, orange: 6, lyca: 18, low: 11 },
+    { date: "Oct 22", play: 45, orange: 11,lyca: 22, low: 12 },
+    { date: "Oct 23", play: 38, orange: 8, lyca: 19, low: 11 },
   ];
 
   const categoryDistribution = [
@@ -85,11 +85,10 @@ export default function Report() {
   ];
 
   const topSources = [
-    { source: "UKE Official", alerts: 156, trend: 12 },
-    { source: "Industry News", alerts: 134, trend: -5 },
-    { source: "EU Regulations", alerts: 98, trend: 23 },
-    { source: "Market Reports", alerts: 87, trend: 8 },
-    { source: "Tech Updates", alerts: 76, trend: -3 },
+    { source: "EUR", alerts: 4.245, trend: 12 },
+    { source: "USD", alerts: 3.63, trend: -5 },
+    { source: "CHF", alerts: 4.58, trend: 23 },
+    { source: "GBP", alerts: 4.835, trend: 8 },
   ];
 
   const aiInsights = [
@@ -196,7 +195,7 @@ export default function Report() {
               <div className="p-2 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-lg">
                 <FileText className="w-5 h-5" />
               </div>
-              <h2 className="text-lg font-semibold">New Regulations</h2>
+              <h2 className="text-lg font-semibold">Regulations Updates</h2>
               <span className="ml-auto text-xs text-slate-400">
                 Last updated: 2 hours ago
               </span>
@@ -306,17 +305,17 @@ export default function Report() {
         </div>
       </div>
       {/* Content Area */}
-      <div className="flex-1 overflow-y-auto p-8 space-y-8">
+      <div className="flex-1 overflow-y-auto px-8  space-y-8">
         {/* Charts Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
           {/* Alert Trend Chart */}
-          <div className="bg-slate-900/50 backdrop-blur-xl border border-slate-800 rounded-xl p-6">
+          <div className="lg:col-span-3 bg-slate-900/50 backdrop-blur-xl border border-slate-800 rounded-xl p-6">
             <div className="flex items-center justify-between mb-6">
-              <h2 className="text-lg font-semibold">Alert Volume Trends</h2>
-              <div className="flex items-center gap-2">
+              <h2 className="text-lg font-semibold">Telecommunication Stock Market</h2>
+              {/* <div className="flex items-center gap-2">
                 <span className="w-3 h-3 bg-purple-500 rounded-full"></span>
                 <span className="text-sm text-slate-400">Total Alerts</span>
-              </div>
+              </div> */}
             </div>
             <ResponsiveContainer width="100%" height={300}>
               <AreaChart data={alertTrendData}>
@@ -343,8 +342,24 @@ export default function Report() {
                 />
                 <Area
                   type="monotone"
-                  dataKey="alerts"
-                  stroke="#8b5cf6"
+                  dataKey="play"
+                  stroke="#8884d8"
+                  fillOpacity={1}
+                  fill="url(#colorAlerts)"
+                  strokeWidth={2}
+                />
+                <Area
+                  type="monotone"
+                  dataKey="orange"
+                  stroke="#ffab58ff"
+                  fillOpacity={1}
+                  fill="url(#colorAlerts)"
+                  strokeWidth={2}
+                />
+                <Area
+                  type="monotone"
+                  dataKey="lyca"
+                  stroke="#349affff"
                   fillOpacity={1}
                   fill="url(#colorAlerts)"
                   strokeWidth={2}
@@ -355,100 +370,37 @@ export default function Report() {
 
           {/* Category Distribution */}
           <div className="bg-slate-900/50 backdrop-blur-xl border border-slate-800 rounded-xl p-6">
-            <h2 className="text-lg font-semibold mb-6">
-              Alert Distribution by Category
-            </h2>
-            <ResponsiveContainer width="100%" height={300}>
-              <PieChart>
-                <Pie
-                  data={categoryDistribution}
-                  cx="50%"
-                  cy="50%"
-                  innerRadius={60}
-                  outerRadius={100}
-                  paddingAngle={2}
-                  dataKey="value"
+            <h2 className="text-lg font-semibold mb-6">Currency Exchange</h2>
+            <div className="space-y-3">
+              {topSources.map((source, i) => (
+                <div
+                  key={i}
+                  className="flex items-center gap-4 p-3 bg-slate-800/50 rounded-lg hover:bg-slate-800 transition-colors"
                 >
-                  {categoryDistribution.map((entry, index) => (
-                    <Cell key={`cell-${index}`} fill={entry.color} />
-                  ))}
-                </Pie>
-                <Tooltip
-                  contentStyle={{
-                    backgroundColor: "#0f172a",
-                    border: "1px solid #334155",
-                    borderRadius: "8px",
-                    fontSize: "12px",
-                  }}
-                />
-              </PieChart>
-            </ResponsiveContainer>
-            <div className="grid grid-cols-2 gap-3 mt-4">
-              {categoryDistribution.map((cat, i) => (
-                <div key={i} className="flex items-center gap-2">
+                  <div className="flex-1">
+                    <div className="font-medium text-sm">{source.source}</div>
+                    <div className="text-xs text-slate-400 mt-1">
+                      {source.alerts} PLN
+                    </div>
+                  </div>
                   <div
-                    className="w-3 h-3 rounded-full"
-                    style={{ backgroundColor: cat.color }}
-                  ></div>
-                  <span className="text-xs text-slate-400">{cat.name}</span>
-                  <span className="text-xs font-semibold ml-auto">
-                    {cat.value}
-                  </span>
+                    className={`flex items-center gap-1 text-sm font-semibold ${
+                      source.trend > 0 ? "text-green-400" : "text-red-400"
+                    }`}
+                  >
+                    {source.trend > 0 ? (
+                      <ArrowUp className="w-4 h-4" />
+                    ) : (
+                      <ArrowDown className="w-4 h-4" />
+                    )}
+                    {Math.abs(source.trend)}%
+                  </div>
                 </div>
               ))}
             </div>
           </div>
         </div>
 
-        {/* AI Insights Section */}
-        <div className="bg-slate-900/50 backdrop-blur-xl border border-slate-800 rounded-xl p-6">
-          <div className="flex items-center gap-3 mb-6">
-            <div className="p-2 bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg">
-              <Brain className="w-5 h-5" />
-            </div>
-            <h2 className="text-lg font-semibold">
-              AI-Generated Strategic Insights
-            </h2>
-            <span className="ml-auto px-3 py-1 bg-purple-500/10 text-purple-400 text-xs font-semibold rounded-full">
-              REAL-TIME
-            </span>
-          </div>
-
-          <div className="space-y-4">
-            {aiInsights.map((insight, i) => (
-              <div
-                key={i}
-                className="bg-slate-800/50 border border-slate-700 rounded-lg p-5 hover:border-purple-500/50 transition-all"
-              >
-                <div className="flex items-start justify-between mb-3">
-                  <div className="flex items-center gap-3">
-                    <Sparkles className="w-5 h-5 text-purple-400" />
-                    <h3 className="font-semibold">{insight.title}</h3>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-xs text-slate-400">Confidence:</span>
-                    <span className="text-sm font-bold text-green-400">
-                      {insight.confidence}%
-                    </span>
-                  </div>
-                </div>
-                <p className="text-sm text-slate-300 leading-relaxed mb-3">
-                  {insight.summary}
-                </p>
-                <div className="flex items-center gap-3">
-                  <span className="px-3 py-1 bg-purple-500/10 text-purple-400 text-xs font-semibold rounded-full">
-                    {insight.category}
-                  </span>
-                  {insight.actionable && (
-                    <span className="px-3 py-1 bg-green-500/10 text-green-400 text-xs font-semibold rounded-full">
-                      ACTION REQUIRED
-                    </span>
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
 
         {/* Tables Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -520,37 +472,6 @@ export default function Report() {
           </div>
         </div>
 
-        {/* Performance Metrics */}
-        <div className="bg-slate-900/50 backdrop-blur-xl border border-slate-800 rounded-xl p-6">
-          <h2 className="text-lg font-semibold mb-6">
-            System Performance Metrics
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {performanceMetrics.map((metric, i) => (
-              <div
-                key={i}
-                className="text-center p-4 bg-slate-800/50 rounded-lg"
-              >
-                <div className="text-2xl font-bold mb-2">{metric.value}</div>
-                <div className="text-xs text-slate-400 mb-2">
-                  {metric.metric}
-                </div>
-                <div
-                  className={`flex items-center justify-center gap-1 text-xs font-semibold ${
-                    metric.trend === "up" ? "text-green-400" : "text-red-400"
-                  }`}
-                >
-                  {metric.trend === "up" ? (
-                    <ArrowUp className="w-3 h-3" />
-                  ) : (
-                    <ArrowDown className="w-3 h-3" />
-                  )}
-                  {metric.change}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
       </div>
     </div>
   );
