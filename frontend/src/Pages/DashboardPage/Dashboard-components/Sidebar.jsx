@@ -23,7 +23,7 @@ const Sidebar = ()=>{
               </div>
               <div>
                 <div className="font-bold text-sm">Pulse Insight</div>
-                <div className="text-[10px] text-slate-500">LIVE MONITORING</div>
+                <div className="text-[10px] text-slate-500"><span className='font-extrabold text-5xl text-green-500'>.</span> LIVE MONITORING </div>
               </div>
               </Link>
             </div>
