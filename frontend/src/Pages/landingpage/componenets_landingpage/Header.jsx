@@ -23,7 +23,7 @@ const Header =() => {
           <a href="#pricing" className="text-slate-300 hover:text-white transition-colors">Pricing</a>
         </nav>
         <button className="px-6 py-2.5 bg-gradient-to-r from-purple-600 to-pink-600 rounded-lg font-medium hover:shadow-lg hover:shadow-purple-500/30 transition-all duration-300 text-sm">
-         <Link to="/Dashboard">Request Demo</Link> 
+         <Link to="/Reports">Request Demo</Link> 
         </button>
       </header>);
 }

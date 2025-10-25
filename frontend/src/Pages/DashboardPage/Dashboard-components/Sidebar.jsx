@@ -3,7 +3,7 @@ import {  Radar, Bell, BarChart3, Activity, Archive, Radio,  Menu, Gauge, Clipbo
 import {  useState } from 'react';
 import {Link, useNavigate} from "react-router-dom"
 const Sidebar = ()=>{
-      const [activeView, setActiveView] = useState('alerts');
+      const [activeView, setActiveView] = useState('Reports');
      const [sidebarOpen, setSidebarOpen] = useState(true);
 
        const stats = {
