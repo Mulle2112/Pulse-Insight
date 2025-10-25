@@ -72,7 +72,7 @@ export default function Report() {
     { date: "Oct 19", play: 28, orange: 5, lyca: 14, low: 9 },
     { date: "Oct 20", play: 41, orange: 9, lyca: 20, low: 12 },
     { date: "Oct 21", play: 35, orange: 6, lyca: 18, low: 11 },
-    { date: "Oct 22", play: 45, orange: 11,lyca: 22, low: 12 },
+    { date: "Oct 22", play: 45, orange: 11, lyca: 22, low: 12 },
     { date: "Oct 23", play: 38, orange: 8, lyca: 19, low: 11 },
   ];
 
@@ -198,6 +198,8 @@ export default function Report() {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
           {/* News Summary Card - 3/4 width */}
           <div className="lg:col-span-3 bg-slate-900/50 backdrop-blur-xl border border-slate-800 rounded-xl p-6">
+          
+          <div className="pb-5 bg-blue-950 p-5 mb-5 rounded">
             <div className="flex items-center gap-3 mb-4">
               <div className="p-2 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-lg">
                 <FileText className="w-5 h-5" />
@@ -208,9 +210,8 @@ export default function Report() {
               </span>
             </div>
 
-            <div className="space-y-4">
-              {/* New Regulations Section */}
-              <div className="border-b border-slate-700 pb-5">
+               {/* New Regulations Section */}
+              <div>
                 <div className="space-y-2">
                   <p className="text-sm text-slate-300 leading-relaxed">
                     The Ministry of Digital Affairs has introduced updated
@@ -225,6 +226,10 @@ export default function Report() {
                   </p>
                 </div>
               </div>
+          </div>
+
+            <div className="space-y-4">
+           
               <div className="flex items-center gap-3 mb-4">
                 <div className="p-2 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-lg">
                   <FileText className="w-3 h-3" />
@@ -318,7 +323,9 @@ export default function Report() {
           {/* Alert Trend Chart */}
           <div className="lg:col-span-3 bg-slate-900/50 backdrop-blur-xl border border-slate-800 rounded-xl p-6">
             <div className="flex items-center justify-between mb-6">
-              <h2 className="text-lg font-semibold">Telecommunication Stock Market</h2>
+              <h2 className="text-lg font-semibold">
+                Telecommunication Stock Market
+              </h2>
               {/* <div className="flex items-center gap-2">
                 <span className="w-3 h-3 bg-purple-500 rounded-full"></span>
                 <span className="text-sm text-slate-400">Total Alerts</span>
@@ -408,7 +415,6 @@ export default function Report() {
           </div>
         </div>
 
-
         {/* Tables Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {/* Top Sources Table */}
@@ -478,7 +484,6 @@ export default function Report() {
             </div>
           </div>
         </div>
-
       </div>
     </div>
   );

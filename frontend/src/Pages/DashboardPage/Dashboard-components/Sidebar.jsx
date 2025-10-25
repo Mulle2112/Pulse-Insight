@@ -1,5 +1,5 @@
 
-import {  Radar, Bell, BarChart3, Activity, Archive, Radio,  Menu, Gauge, ClipboardList } from 'lucide-react';
+import {  Radar, Bell, BarChart3, Activity, Archive, Radio,  Menu, Gauge, ClipboardList, Settings } from 'lucide-react';
 import {  useState } from 'react';
 import {Link, useNavigate} from "react-router-dom"
 const Sidebar = ()=>{
@@ -38,9 +38,7 @@ const Sidebar = ()=>{
             { id: 'Reports', icon: Gauge, label: 'Dashboard', badge: stats.unread },
             { id: 'Dashboard', icon: Bell, label: 'News', badge: stats.unread },
             { id: 'Regulations', icon: ClipboardList, label: 'Regulations', badge: stats.unread },
-            { id: 'analytics', icon: BarChart3, label: 'Analytics' },
-            { id: 'sources', icon: Radio, label: 'Sources' },
-            { id: 'archive', icon: Archive, label: 'Archive' }
+            { id: '#Settings', icon: Settings, label: 'Settings' },
           ].map(item => (
             <button
               key={item.id}

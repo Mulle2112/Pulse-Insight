@@ -4,14 +4,15 @@ import {  Bell,  AlertCircle,  Clock, Eye }  from 'lucide-react';
 
 const Cards = ()=>{
       const stats = {  /// cchange this later
-        total: 8,
-        urgent: 2,
+        total: 10,
+        urgent: 10,
         unread: 4,
+        today: 0
     };
     return (
          <div className="px-8 py-6 grid grid-cols-4 gap-4">
           {[
-            { label: 'Total Alerts', value: stats.total, icon: Bell, color: 'purple' },
+            { label: 'Total', value: stats.total, icon: Bell, color: 'purple' },
             { label: 'Urgent', value: stats.urgent, icon: AlertCircle, color: 'red' },
             { label: 'Unread', value: stats.unread, icon: Eye, color: 'blue' },
             { label: 'Today', value: stats.today, icon: Clock, color: 'green' }

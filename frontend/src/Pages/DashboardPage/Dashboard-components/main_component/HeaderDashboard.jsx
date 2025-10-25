@@ -1,5 +1,5 @@
  
-import {  RefreshCw,   Calendar } from 'lucide-react';
+import {  RefreshCw,   Calendar, User } from 'lucide-react';
 import  { useState} from 'react'
 const HeaderDashboard = ()=>{
 const [isRefreshing, setIsRefreshing] = useState(false);
@@ -16,15 +16,18 @@ return(
             </div>
             
             <div className="flex items-center gap-4">
-              <button 
+              {/* <button 
                 onClick={handleRefresh}
                 className={`p-2 hover:bg-slate-800 rounded-lg transition-all ${isRefreshing ? 'animate-spin' : ''}`}
               >
                 <RefreshCw className="w-5 h-5" />
-              </button>
+              </button> */}
               <div className="flex items-center gap-2 px-4 py-2 bg-slate-800 rounded-lg">
                 <Calendar className="w-4 h-4 text-slate-400" />
                 <span className="text-sm">{new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
+              </div>
+              <div className="flex items-center gap-2 p-2 bg-slate-800 rounded-lg hover:cursor-pointer">
+                <User className="w-4 h-4 text-slate-400" />
               </div>
             </div>
           </div>
