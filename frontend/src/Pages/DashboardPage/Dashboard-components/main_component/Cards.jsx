@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import {  Bell,  AlertCircle,  Clock, Eye }  from 'lucide-react';
 
-const Cards = ()=>{
+const Cards = ({alertTotal})=>{
       const stats = {  /// cchange this later
         total: 8,
         urgent: 2,

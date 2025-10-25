@@ -10,13 +10,13 @@ import Cards from './Dashboard-components/main_component/Cards'
 
 export default function Dashboard() {
 
-  const [filterCategory, setFilterCategory] = useState('telecom');
+  const [filterCategory, setFilterCategory] = useState('5G network fiber broadband Poland');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedAlert, setSelectedAlert] = useState(null); 
-  const apiEndpoint = "http://localhost:3001/api/news";
+  const apiEndpoint = "http://localhost:3000/score-news";
   const {data , loading , error} = useFetch(apiEndpoint ,filterCategory);
   
-  
+  const alertTotal   = 8;
 
 
   {/*const filteredAlerts = data.filter(alert => {
@@ -39,7 +39,7 @@ export default function Dashboard() {
        <HeaderDashboard />
 
         {/* Stats Cards */}
-        <Cards />
+        <Cards alertTotal={alertTotal} />
 
 
         {/* Filters & Search */}
@@ -61,11 +61,11 @@ export default function Dashboard() {
               onChange={(e) => setFilterCategory(e.target.value)}
               className="pl-4 pr-10 py-3 bg-slate-900 border border-slate-800 rounded-lg text-sm appearance-none focus:outline-none focus:border-purple-500/50 cursor-pointer"
             >
-              <option value="all">All Categories</option>
-              <option value="5G network fiber broadband Poland">Digital Infrastructure & 5G Trends</option>
-              <option value="AI regulation data privacy Poland EU">AI & Data Policy Impact</option>
-              <option value="Digital Infrastructure & 5G Trends">5G network fiber broadband Poland</option>
-              <option value="Play Allegro Scaleway OR P4 Poland">Market Movers – Tech Giants</option>
+              <span>All Categories</span>
+ <option value="5g network fiber broadband poland">5G Network & Fiber Broadband (Poland)</option>
+  <option value="ai regulation data privacy poland eu">AI Regulation & Data Privacy (EU)</option>
+  <option value="digital infrastructure 5g trends">Digital Infrastructure & 5G Trends</option>
+  <option value="play allegro scaleway or p4 poland">Market Movers – Play, Allegro, Scaleway, P4</option>
             </select>
             <ChevronDown className="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" />
           </div>
@@ -77,7 +77,7 @@ export default function Dashboard() {
             {error && <h6 className="text-red-400">❌ Something went wrong!</h6>}
 
               {/* Alerts List */}
-            <ListAlert data={data} setSelectedAlert={setSelectedAlert} />
+            <ListAlert data={data} setSelectedAlert={setSelectedAlert}  />
             
     
 
