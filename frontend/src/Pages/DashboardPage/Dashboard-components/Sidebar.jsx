@@ -3,7 +3,7 @@ import {  Radar, Bell, BarChart3, Activity, Archive, Radio,  Menu, Gauge, Clipbo
 import {  useState } from 'react';
 import {Link, useNavigate} from "react-router-dom"
 const Sidebar = ()=>{
-      const [activeView, setActiveView] = useState('Reports');
+      const [activeView, setActiveView] = useState('Dashboard');
      const [sidebarOpen, setSidebarOpen] = useState(true);
 
        const stats = {
@@ -35,8 +35,8 @@ const Sidebar = ()=>{
 
         <nav className="flex-1 p-4 space-y-2">
           {[
-            { id: 'Reports', icon: Gauge, label: 'Dashboard', badge: stats.unread },
-            { id: 'Dashboard', icon: Bell, label: 'News', badge: stats.unread },
+            { id: 'Dashboard', icon: Gauge, label: 'Dashboard', badge: stats.unread },
+            { id: 'News', icon: Bell, label: 'News', badge: stats.unread },
             { id: 'Regulations', icon: ClipboardList, label: 'Regulations', badge: stats.unread },
             { id: '#Settings', icon: Settings, label: 'Settings' },
           ].map(item => (

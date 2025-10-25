@@ -12,8 +12,8 @@ function App() {
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route element={<Shell />}>
-          <Route path="/Dashboard" element={<Dashboard />} />
-          <Route path="/Reports" element={<Report />} />
+          <Route path="/News" element={<Dashboard />} />
+          <Route path="/Dashboard" element={<Report />} />
           <Route path="/Regulations" element={<Regulations />} />
         </Route>
       </Routes>
