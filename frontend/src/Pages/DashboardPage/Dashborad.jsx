@@ -23,11 +23,14 @@ import HeaderDashboard from "./Dashboard-components/main_component/HeaderDashboa
 import Cards from "./Dashboard-components/main_component/Cards";
 
 export default function Dashboard() {
-  const [filterCategory, setFilterCategory] = useState("telecom");
-  const [searchQuery, setSearchQuery] = useState("");
-  const [selectedAlert, setSelectedAlert] = useState(null);
-  const apiEndpoint = "http://localhost:3001/api/news";
-  const { data, loading, error } = useFetch(apiEndpoint, filterCategory);
+
+  const [filterCategory, setFilterCategory] = useState('5G network fiber broadband Poland');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [selectedAlert, setSelectedAlert] = useState(null); 
+  const apiEndpoint = "http://localhost:3000/score-news";
+  const {data , loading , error} = useFetch(apiEndpoint ,filterCategory);
+  
+  const alertTotal   = 8;
 
   {
     /*const filteredAlerts = data.filter(alert => {

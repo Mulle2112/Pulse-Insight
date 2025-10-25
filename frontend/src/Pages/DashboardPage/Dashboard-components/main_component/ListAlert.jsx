@@ -8,17 +8,17 @@ const ListAlert = ({data , setSelectedAlert})=>{
         <div className="flex-1 overflow-y-auto px-8 pb-8">
              <div className="space-y-3">
             {(
-              data.articles.map((alert)=>
+              data.news.map((alert)=>
                   <div
-                key={alert.publishedAt}
+                key={alert.publish_date}
                 onClick={() => setSelectedAlert(alert)}
                 className={`p-5 bg-slate-900/50 border rounded-xl cursor-pointer transition-all hover:border-purple-500/30 ${
                   !alert.read ? 'border-slate-700' : 'border-slate-800'
                 }`}
               >
                 <div className="flex items-start gap-4">
-                  <div className={`p-2 rounded-lg border ${getUrgencyColor("heigh")}`}>  
-                    {getUrgencyIcon("heigh")}
+                  <div className={`p-2 rounded-lg border ${getUrgencyColor(alert.priority)}`}>  
+                    {getUrgencyIcon(alert.priority)}
                   </div>
 
                     <div className="flex-1 min-w-0">
@@ -32,27 +32,27 @@ const ListAlert = ({data , setSelectedAlert})=>{
                     <div className="flex items-center gap-4 mb-3 text-sm text-slate-400">
                       <span className="flex items-center gap-1">
                         <Radio className="w-3 h-3" />
-                       {alert.source.name}
+                       {alert.sourceName}
                       </span>
                       <span className="flex items-center gap-1">
                         <Clock className="w-3 h-3" />
-                        {(alert.publishedAt)}
+                        {(alert.publish_date)}
                       </span>
                       <span className={`px-2 py-0.5 rounded text-xs font-medium ${
-                        alert.impact === 'high' ? 'bg-red-500/20 text-red-400' :
-                        alert.impact === 'medium' ? 'bg-yellow-500/20 text-yellow-400' :
+                        alert.priority === 'high' ? 'bg-red-500/20 text-red-400' :
+                        alert.priority === 'medium' ? 'bg-yellow-500/20 text-yellow-400' :
                         'bg-green-500/20 text-green-400'
                       }`}>
-                        Impact: heigh
+                        Impact:   {alert.priority}
                       </span>
                     </div>
 
-                    <p className="text-sm text-slate-300 mb-3 line-clamp-2">{alert.description}</p>
+                    <p className="text-sm text-slate-300 mb-3 line-clamp-2">{alert.summary}</p>
 
                     <div className="flex items-center gap-2">
                      
                         <span   className="px-2 py-1 bg-slate-800 text-slate-400 text-xs rounded">
-                          tag1
+                          {alert.tags}
                         </span>
                     
                     </div>
@@ -60,10 +60,10 @@ const ListAlert = ({data , setSelectedAlert})=>{
                      <div className="flex flex-col items-end gap-2 flex-shrink-0">
                     <div className="flex items-center gap-2">
                       <Brain className="w-4 h-4 text-purple-400" />
-                      <span className="text-sm font-medium">84%</span>
+                      <span className="text-sm font-medium"></span>
                     </div>
                     <button className="p-2 hover:bg-slate-800 rounded-lg transition-all">
-                      <a href={alert.url}>
+                      <a href={alert.sourceUrl}>
                         <ExternalLink className="w-4 h-4" />
                       </a>
                     </button>
