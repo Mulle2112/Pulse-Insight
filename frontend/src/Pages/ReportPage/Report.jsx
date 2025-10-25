@@ -85,10 +85,17 @@ export default function Report() {
   ];
 
   const topSources = [
-    { source: "EUR", alerts: 4.245, trend: 12 },
-    { source: "USD", alerts: 3.63, trend: -5 },
-    { source: "CHF", alerts: 4.58, trend: 23 },
-    { source: "GBP", alerts: 4.835, trend: 8 },
+    { source: "EUR", alerts: 4.245, trend: 2 },
+    { source: "USD", alerts: 3.63, trend: -1.5 },
+    { source: "CHF", alerts: 4.58, trend: 2 },
+    { source: "GBP", alerts: 4.835, trend: 1.5 },
+  ];
+  const topCompetitors = [
+    { source: "Play", alerts: "49.6 billion PLN", trend: 34 },
+    { source: "Orange", alerts: "46.9 billion PLN", trend: 12 },
+    { source: "Lyca", alerts: "1 < billion PLN", trend: -5 },
+    { source: "T-mobile", alerts: "13.5 billion PLN", trend: 23 },
+    { source: "Plus", alerts: "8.6 billion PLN", trend: 8 },
   ];
 
   const aiInsights = [
@@ -406,9 +413,9 @@ export default function Report() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {/* Top Sources Table */}
           <div className="bg-slate-900/50 backdrop-blur-xl border border-slate-800 rounded-xl p-6">
-            <h2 className="text-lg font-semibold mb-6">Top Alert Sources</h2>
+            <h2 className="text-lg font-semibold mb-6">Top Competitors</h2>
             <div className="space-y-3">
-              {topSources.map((source, i) => (
+              {topCompetitors.map((source, i) => (
                 <div
                   key={i}
                   className="flex items-center gap-4 p-3 bg-slate-800/50 rounded-lg hover:bg-slate-800 transition-colors"
@@ -416,7 +423,7 @@ export default function Report() {
                   <div className="flex-1">
                     <div className="font-medium text-sm">{source.source}</div>
                     <div className="text-xs text-slate-400 mt-1">
-                      {source.alerts} alerts
+                      {source.alerts}
                     </div>
                   </div>
                   <div
