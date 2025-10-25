@@ -58,7 +58,7 @@ const OpenedAlert = ({selectedAlert , setSelectedAlert})=>{
                 </div>
                 <div className="p-4 bg-slate-800/50 rounded-lg">
                   <div className="text-xs text-slate-500 mb-1">Category</div>
-                  <div className="text-lg font-bold capitalize">test</div>
+                  <div className="text-lg font-bold capitalize">{selectedAlert.index}</div>
                 </div>
               </div>
 
@@ -91,15 +91,15 @@ const OpenedAlert = ({selectedAlert , setSelectedAlert})=>{
 
               <div className="flex gap-3">
                 <button className="flex-1 px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 rounded-lg font-semibold hover:shadow-lg transition-all flex items-center justify-center gap-2">
-                  <a href={selectedAlert.publisher.resource}>
+                  <a href={selectedAlert.publisher.resource} className='flex items-center gap-4' target='_blank'>
                   <ExternalLink className="w-4 h-4" />
                   View Original Source
                   </a>
                 </button>
-                <button className="px-6 py-3 border border-slate-700 rounded-lg font-semibold hover:bg-slate-800 transition-all flex items-center gap-2">
+                {/* <button className="px-6 py-3 border border-slate-700 rounded-lg font-semibold hover:bg-slate-800 transition-all flex items-center gap-2">
                   <Archive className="w-4 h-4" />
                   Archive
-                </button>
+                </button> */}
               </div>
             </div>
           </div>
