@@ -1,0 +1,155 @@
+{
+  "summary": "Poland is rapidly advancing its digital infrastructure, with the National Broadband Plan targeting universal 100 Mbps access and gigabit speeds in key sectors by the end of 2025. Major operators such as Orange, Play and T‑Mobile are expanding 5G coverage, launching ultra‑fast fibre services and deepening partnerships with equipment vendors like Ericsson. The regulatory landscape is evolving, highlighted by upcoming 700 MHz spectrum auctions and a solid legal framework for 5G deployment. Significant public‑private financing, including EIB loans, underpins network roll‑out, while broadband penetration now exceeds 95% of households. These developments position Poland as a leading market in Central Europe for next‑generation connectivity and set the stage for broader AI and digital service adoption.",
+  "news": [
+    {
+      "id": 1,
+      "category": "Infrastructure",
+      "title": "Broadband in Poland - National Broadband Plan 2025 Progress",
+      "tags": [
+        "Broadband",
+        "Infrastructure",
+        "Policy"
+      ],
+      "priority": "high",
+      "summary": "Poland’s National Broadband Plan aims for universal 100 Mbps access by the end of 2025, with gigabit‑speed connections for schools, businesses and transport hubs. The plan also targets full 5G coverage along major routes and urban centres, marking a major step toward a Gigabit Society.",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/broadband-poland",
+      "sourceName": "European Commission",
+      "publish_date": "2025-09-10"
+    },
+    {
+      "id": 2,
+      "category": "Market",
+      "title": "Connecting Poland: The Pulse of 5G Innovation and Expansion",
+      "tags": [
+        "5G",
+        "Expansion",
+        "Operators"
+      ],
+      "priority": "medium",
+      "summary": "Orange Polska, T‑Mobile and Play are leading Poland’s 5G rollout, with Play planning to launch services in over 1,000 sites by 2025 and deliver speeds up to 1 Gbps. The article highlights competitive dynamics and upcoming network densification.",
+      "sourceUrl": "https://www.telecomrevieweurope.com/articles/reports-and-coverage/connecting-poland-the-pulse-of-5g-innovation-and-expansion/",
+      "sourceName": "Telecom Review Europe",
+      "publish_date": "2024-12-13"
+    },
+    {
+      "id": 3,
+      "category": "Infrastructure",
+      "title": "Inside Poland's Internet Boom: From Urban Speeds to Satellite Signals",
+      "tags": [
+        "Broadband",
+        "Fiber",
+        "Satellite"
+      ],
+      "priority": "medium",
+      "summary": "By 2023, 75 % of Polish homes were passed by fiber, raising overall fixed‑broadband coverage to 86.9 % of households, with rural reach at 74 %. The piece discusses how satellite solutions complement the fibre rollout to meet the 2025 universal‑high‑speed goal.",
+      "sourceUrl": "https://ts2.tech/en/inside-polands-internet-boom-from-urban-speeds-to-satellite-signals/",
+      "sourceName": "TS2 Space",
+      "publish_date": "2025-08-25"
+    },
+    {
+      "id": 4,
+      "category": "Regulation",
+      "title": "5G regulation and law in Poland - 700 MHz Auction Expected June 2025",
+      "tags": [
+        "5G",
+        "Spectrum",
+        "Regulation"
+      ],
+      "priority": "high",
+      "summary": "Poland’s telecom regulator UKE plans to allocate the 700 MHz band in June 2025, completing the spectrum portfolio after the 3.6 GHz auction in 2023. The guide also notes the availability of dedicated 3.8‑4.2 GHz frequencies for private 5G networks.",
+      "sourceUrl": "https://cms.law/en/int/expert-guides/cms-expert-guide-to-5g-regulation-and-law/poland",
+      "sourceName": "CMS Law",
+      "publish_date": "2025-03-03"
+    },
+    {
+      "id": 5,
+      "category": "Market",
+      "title": "Play, Ericsson Expand Partnership to Advance 5G and Digital Infrastructure in Poland",
+      "tags": [
+        "5G",
+        "Partnership",
+        "Infrastructure"
+      ],
+      "priority": "medium",
+      "summary": "Play and Ericsson are deepening their collaboration, with Ericsson equipment now comprising almost half of Play’s radio network and nearly 6,000 base stations deployed. The expanded partnership aims to accelerate 5G coverage and modernise digital infrastructure.",
+      "sourceUrl": "https://www.thefastmode.com/technology-solutions/44467-play-ericsson-expand-partnership-to-advance-5g-and-digital-infrastructure-in-poland",
+      "sourceName": "TheFastMode",
+      "publish_date": "2025-06-18"
+    },
+    {
+      "id": 6,
+      "category": "Market",
+      "title": "Orange Poland Launches 8 Gbps Fibre Broadband Service",
+      "tags": [
+        "Fiber",
+        "8Gbps",
+        "Broadband"
+      ],
+      "priority": "medium",
+      "summary": "Orange Poland rolled out an 8 Gbps fibre‑to‑the‑home service for over 830,000 households in Warsaw and Krakow, leveraging XGS‑PON technology. The launch coincides with continued 5G C‑band expansion, further boosting overall internet speeds.",
+      "sourceUrl": "https://telecomtalk.info/orange-poland-launches-8gbps-fibre-broadband-service/944252/",
+      "sourceName": "TelecomTalk",
+      "publish_date": "2025-03-20"
+    },
+    {
+      "id": 7,
+      "category": "Finance",
+      "title": "PLAY P4 NETWORK DEVELOPMENT 5G - EIB Financing for Mobile Network Expansion",
+      "tags": [
+        "Financing",
+        "5G",
+        "Infrastructure"
+      ],
+      "priority": "low",
+      "summary": "The European Investment Bank approved a loan to Play (P4) for further mobile‑network development, aligning with Poland’s 2025 Gigabit Society targets and the EU Digital Compass. The financing supports both 5G rollout and broadband expansion in underserved areas.",
+      "sourceUrl": "https://www.eib.org/en/projects/pipelines/all/20180493",
+      "sourceName": "European Investment Bank",
+      "publish_date": "2022-01-24"
+    },
+    {
+      "id": 8,
+      "category": "Overview",
+      "title": "Internet in Poland - 5G Auction Completed, 95.9% Household Internet Access in 2024",
+      "tags": [
+        "Broadband",
+        "5G Auction",
+        "Statistics"
+      ],
+      "priority": "low",
+      "summary": "By the end of 2024, 95.9 % of Polish households had internet access, with 72.1 % using fixed broadband at a median speed of 152 Mbps. The article notes the completion of the 2023 5G auction and the March 2025 closure of the 700 MHz band auction.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Internet_in_Poland",
+      "sourceName": "Wikipedia",
+      "publish_date": "2025-10-10"
+    },
+    {
+      "id": 9,
+      "category": "Consumer",
+      "title": "The Mobile Internet in Poland 2025: How to choose the best option?",
+      "tags": [
+        "Mobile Internet",
+        "5G",
+        "Operators"
+      ],
+      "priority": "low",
+      "summary": "A consumer‑focused guide outlining the state of mobile internet in Poland, highlighting the rapid 5G rollout and recommending Orange as the operator with the broadest coverage. It offers tips for selecting plans based on speed and price.",
+      "sourceUrl": "https://polandesim.com/mobile-internet/",
+      "sourceName": "Poland eSIM",
+      "publish_date": "2024-09-16"
+    },
+    {
+      "id": 10,
+      "category": "Regulation",
+      "title": "Poland 5G Legal Framework - National Broadband Plan Goals",
+      "tags": [
+        "5G",
+        "Legal Framework",
+        "Policy"
+      ],
+      "priority": "high",
+      "summary": "The article summarises Poland’s 5G legal framework, reaffirming the National Broadband Plan’s 2025 goal of universal 100 Mbps internet and gigabit connectivity in schools, universities, transport hubs and enterprises. It outlines the regulatory measures supporting these targets.",
+      "sourceUrl": "https://www.trade.gov/market-intelligence/poland-5g-legal-framework",
+      "sourceName": "U.S. Trade.gov",
+      "publish_date": "2025-05-28"
+    }
+  ]
+}

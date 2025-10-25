@@ -1,0 +1,174 @@
+{
+  "summary": "Recent EU initiatives signal a decisive push to close Europe’s digital gap. The 5G Observatory 2025 shows 94.3% household coverage and introduces the forthcoming Digital Networks Act, a unified regulatory framework aimed at boosting investment and security. The Commission’s upgraded 5G strategy targets gigabit broadband for all homes and full 5G coverage in populated areas by 2030, backed by climate‑neutral edge nodes. Market analyses forecast explosive growth: private 5G networks could expand at a 48% CAGR to 2034, while the broader 5G services market may reach €2.6 trillion by 2033, with Germany leading. However, uneven rollout persists, as Nordic and Mediterranean nations outpace the UK and Belgium, underscoring the need for coordinated policy and scale‑up efforts across Europe.",
+  "news": [
+    {
+      "id": 1,
+      "category": "Regulation",
+      "title": "5G Observatory 2025: EU Achieves 94.3% Household Coverage, Digital Networks Act Planned",
+      "tags": [
+        "5G",
+        "Regulation",
+        "Infrastructure",
+        "Coverage",
+        "Digital Networks Act"
+      ],
+      "priority": "high",
+      "summary": "The EU’s 5G Observatory reports 94.3% household coverage, placing Europe among the global leaders. The Commission announced the Digital Networks Act, slated for late‑2025, to harmonise investment rules and security standards across member states.",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/5g-observatory-2025",
+      "sourceName": "European Commission",
+      "publish_date": "2025-01-15"
+    },
+    {
+      "id": 3,
+      "category": "Infrastructure",
+      "title": "Europe's 5G Strategy in Digital Decade: All Populated Areas to Get 5G by 2030",
+      "tags": [
+        "5G",
+        "Infrastructure",
+        "Digital Decade",
+        "Policy",
+        "Edge Nodes"
+      ],
+      "priority": "high",
+      "summary": "The European Commission raised its 5G ambition, pledging gigabit broadband for every household and full 5G coverage in all populated areas by 2030, alongside deployment of at least 10,000 climate‑neutral edge nodes.",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/5g-digital-decade",
+      "sourceName": "European Commission",
+      "publish_date": "2025-02-20"
+    },
+    {
+      "id": 2,
+      "category": "Analysis",
+      "title": "Europe Can't Fall Further Behind on Digitalization and 5G Infrastructure Investment",
+      "tags": [
+        "Investment",
+        "Infrastructure",
+        "Scale",
+        "Policy",
+        "Digitalization"
+      ],
+      "priority": "medium",
+      "summary": "A World Economic Forum analysis highlights that Europe invests less than half of what the US does in digital infrastructure, with operators averaging only 5 million subscribers, limiting economies of scale and slowing 5G rollout.",
+      "sourceUrl": "https://www.weforum.org/stories/2025/01/europe-digitalization-5g-broadband-infrastructure/",
+      "sourceName": "World Economic Forum",
+      "publish_date": "2025-01-09"
+    },
+    {
+      "id": 4,
+      "category": "Infrastructure",
+      "title": "5G Infrastructure in Europe: Sweden, Greece Lead with 75%+ Coverage While UK, Belgium Lag",
+      "tags": [
+        "5G",
+        "Coverage",
+        "Policy",
+        "Infrastructure",
+        "Regional Disparities"
+      ],
+      "priority": "medium",
+      "summary": "AInvest’s report maps 5G availability across Europe, showing Nordic and Mediterranean countries exceeding 75% coverage, whereas the UK, Belgium and Hungary remain below 50%, a gap attributed to policy execution rather than geography.",
+      "sourceUrl": "https://www.ainvest.com/news/5g-infrastructure-europe-navigating-policy-driven-opportunities-high-growth-markets-2507/",
+      "sourceName": "AInvest",
+      "publish_date": "2025-07-20"
+    },
+    {
+      "id": 5,
+      "category": "Market",
+      "title": "Europe Private 5G Network Market to Grow at 48.1% CAGR Through 2034, Germany Leads with 27.71% Share",
+      "tags": [
+        "Private 5G",
+        "Market",
+        "Growth",
+        "Germany",
+        "Industry 4.0"
+      ],
+      "priority": "medium",
+      "summary": "Polaris Market Research projects the European private 5G market to expand from $1.08 bn in 2024 to a 48.1% CAGR through 2034, with Germany commanding the largest share due to strong Industry 4.0 adoption.",
+      "sourceUrl": "https://www.polarismarketresearch.com/industry-analysis/europe-private-5g-network-market",
+      "sourceName": "Polaris Market Research",
+      "publish_date": "2025-06-12"
+    },
+    {
+      "id": 6,
+      "category": "Market",
+      "title": "Europe 5G Services Market to Reach $2.6 Trillion by 2033, Germany Holds 23.7% Share",
+      "tags": [
+        "5G Services",
+        "Market",
+        "Revenue",
+        "Germany",
+        "Forecast"
+      ],
+      "priority": "medium",
+      "summary": "Market Data Forecast estimates the European 5G services market at $63.66 bn in 2025, soaring to $2.6 trn by 2033, with Germany contributing nearly a quarter of the market thanks to early adoption and a robust industrial base.",
+      "sourceUrl": "https://www.marketdataforecast.com/market-reports/europe-5g-services-market",
+      "sourceName": "Market Data Forecast",
+      "publish_date": "2025-04-16"
+    },
+    {
+      "id": 7,
+      "category": "Analysis",
+      "title": "GSMA Report: Europe to Hit 44% 5G Adoption by 2025, but Lags Behind Japan, US, South Korea",
+      "tags": [
+        "Adoption",
+        "5G",
+        "Benchmarking",
+        "Policy",
+        "GSMA"
+      ],
+      "priority": "medium",
+      "summary": "GSMA predicts 311 million 5G connections in Europe by 2025 (44% adoption), yet notes the continent trails leading markets, calling for stronger policy measures to meet Digital Decade targets.",
+      "sourceUrl": "https://www.gsma.com/about-us/regions/europe/news/the-future-of-5g-in-europe/",
+      "sourceName": "GSMA Europe",
+      "publish_date": "2024-05-29"
+    },
+    {
+      "id": 8,
+      "category": "Policy",
+      "title": "5G Action Plan for Europe: €700 Million Investment Through Horizon 2020, Target 225 Billion Revenue by 2025",
+      "tags": [
+        "Investment",
+        "Action Plan",
+        "Horizon 2020",
+        "Revenue",
+        "Policy"
+      ],
+      "priority": "medium",
+      "summary": "The European Commission’s 5G Action Plan channels €700 m via Horizon 2020 to accelerate network roll‑out, aiming for €225 bn annual global 5G revenue by 2025.",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/5g-action-plan",
+      "sourceName": "European Commission",
+      "publish_date": "2024-11-08"
+    },
+    {
+      "id": 9,
+      "category": "Analysis",
+      "title": "Europe Needs to Catch Up on Digitalization: Scale and Investment Gap vs US and China",
+      "tags": [
+        "Scale",
+        "Investment Gap",
+        "Digitalization",
+        "Operator Landscape"
+      ],
+      "priority": "low",
+      "summary": "Ericsson’s blog underscores Europe’s fragmented operator market—over 100 players with average 5 million subscribers—resulting in investment levels less than half of the US and hindering digital transformation.",
+      "sourceUrl": "https://www.ericsson.com/en/blog/2025/1/europe-cant-afford-to-fall-further-behind-on-digitalization",
+      "sourceName": "Ericsson",
+      "publish_date": "2025-01-09"
+    },
+    {
+      "id": 10,
+      "category": "Policy",
+      "title": "State of Digital Decade 2025: EU Progress on Digital Infrastructure, Skills, and Public Services",
+      "tags": [
+        "Digital Decade",
+        "Infrastructure",
+        "Skills",
+        "Public Services",
+        "Progress Report"
+      ],
+      "priority": "medium",
+      "summary": "The EU’s 2025 State of Digital Decade report evaluates progress across four pillars—digital infrastructure, business digitalisation, skills, and public services—highlighting achievements and gaps ahead of the 2030 targets.",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/library/2025-report-state-digital-decade",
+      "sourceName": "European Commission",
+      "publish_date": "2025-09-18"
+    }
+  ]
+}
