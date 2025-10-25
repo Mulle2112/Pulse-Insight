@@ -73,7 +73,7 @@ Future versions will add:
    ┌─────────────────────────────────┐
    │ Frontend / API Client / CRM     │
    │  - Dashboard visualizations     │
-   │  - Salesforce integration       │
+   │  - crm integration              │
    │  -  Email alerts                │
    └─────────────────────────────────┘
 ```
@@ -83,14 +83,14 @@ Future versions will add:
 Clone the repository
 git clone https://github.com/ziadkaroune/smartTracker-project
 
-### frontend
+### Frontend
 cd smartTracker-project/frontend
 ```
 npm install
 npm run dev
 
 ```
-# Server Port ( front end )
+### Server Port ( front end )
 PORT=5173 (vite default port config )
 
 #### backend
@@ -107,7 +107,7 @@ SCALEWAY_API_KEY=your-scaleway-api-key
 NEWS_API_URL=https://newsapi.org/v2/everything
 NEWS_API_KEY=your-newsapi-key
 ```
-# Server Port ( backend )
+##### Server Port ( backend )
 PORT=3000
 
 #### 1 - Run the cron job to fetch news
@@ -124,7 +124,7 @@ node server.js
 - Access your backend here:
 👉 http://localhost:3000
 
-### API Usage
+#### API Usage
 - POST /score-news
 ```
 Request:
@@ -149,7 +149,7 @@ Response:
   ]
 }
 ```
-🧩 Categories Monitored
+#### Categories Monitored
 
 The current MVP tracks these focus areas:
 
@@ -158,7 +158,7 @@ The current MVP tracks these focus areas:
 🌐 Digital Infrastructure & 5G Trends	Global and regional tech infrastructure changes.
 🏢 Play / Allegro / Scaleway / P4 Poland	Corporate activities, mergers, and strategic shifts.
 
-## New categories can be easily added in cronFetchNews.js.
+#### New categories can be easily added in cronFetchNews.js.
 
 MVP – Core AI summarization & category tracking \
 - Phase 2 – Email & Slack alert automation \
@@ -166,7 +166,7 @@ MVP – Core AI summarization & category tracking \
 - Phase 4 – Frontend dashboard (Next.js + Recharts) \
 - phase 5 – Multi-language EU coverage (EN, PL, DE, FR) \
 
-🧩 Example Output (High-Level Summary)
+##### Example Output (High-Level Summary)
 {
   "summary": "Telecom operators in Poland are expanding fiber and 5G infrastructure. EU regulators advance AI compliance laws with potential impacts on data governance.",
   "news": [
@@ -181,17 +181,14 @@ MVP – Core AI summarization & category tracking \
   ]
 }
 
-# Vision
+#### Vision
 
 - Pulse Insight aims to become a leading AI-driven market intelligence platform for digital infrastructure and regulatory monitoring in Europe.
 
-### This MVP demonstrates:
+#### This MVP demonstrates:
 
 -Automated data ingestion
-
 -AI summarization at scale
-
 -Extensible integration capability
-
 -The long-term goal is to deliver a fully autonomous competitive and regulatory intelligence solution integrated across business workflows.
 
