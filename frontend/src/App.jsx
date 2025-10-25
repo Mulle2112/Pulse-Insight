@@ -4,6 +4,7 @@ import Dashboard from "./Pages/DashboardPage/Dashborad";
 import { Routes, Route } from "react-router-dom";
 import Report from "./Pages/ReportPage/Report";
 import Shell from "./helpers/shell";
+import Regulations from "./Pages/RegulationPage/Regulation";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
         <Route element={<Shell />}>
           <Route path="/Dashboard" element={<Dashboard />} />
           <Route path="/Reports" element={<Report />} />
+          <Route path="/Regulations" element={<Regulations />} />
         </Route>
       </Routes>
     </>
