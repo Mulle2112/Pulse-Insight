@@ -15,23 +15,23 @@ const OpenedAlert = ({selectedAlert , setSelectedAlert})=>{
                   </div>
                   <div>
                     <span className={`text-xs font-bold uppercase ${
-                      selectedAlert.urgency === 'urgent' ? 'text-red-400' :
-                      selectedAlert.urgency === 'monitor' ? 'text-yellow-400' :
+                      selectedAlert?.urgency === 'urgent' ? 'text-red-400' :
+                      selectedAlert?.urgency === 'monitor' ? 'text-yellow-400' :
                       'text-green-400'
                     }`}>
                       {"heigh"}
                     </span>
-                    <div className="text-xs text-slate-500">{TimeAgo(alert.publishedAt)}</div>
+                    <div className="text-xs text-slate-500">{TimeAgo(alert.modified)}</div>
                   </div>
                 </div>
-                <h2 className="text-2xl font-bold mb-2">{selectedAlert.title}</h2>
+                <h2 className="text-2xl font-bold mb-2">{selectedAlert.title.en}</h2>
                 <div className="flex items-center gap-4 text-sm text-slate-400">
                   <span className="flex items-center gap-1">
                     <Radio className="w-3 h-3" />
-                    {selectedAlert.source.name}
+                    {selectedAlert.publisher.name}
                   </span>
                   <span className="px-2 py-0.5 bg-purple-500/20 text-purple-400 rounded text-xs">
-                    {selectedAlert.category}
+                    {selectedAlert.publisher.type}
                   </span>
                 </div>
               </div>
@@ -45,8 +45,8 @@ const OpenedAlert = ({selectedAlert , setSelectedAlert})=>{
                 <div className="p-4 bg-slate-800/50 rounded-lg">
                   <div className="text-xs text-slate-500 mb-1">Impact Level</div>
                   <div className={`text-lg font-bold ${
-                    selectedAlert.impact === 'high' ? 'text-red-400' :
-                    selectedAlert.impact === 'medium' ? 'text-yellow-400' :
+                    selectedAlert?.impact === 'high' ? 'text-red-400' :
+                    selectedAlert?.impact === 'medium' ? 'text-yellow-400' :
                     'text-green-400'
                   }`}>
                     {'heigh'}
@@ -54,7 +54,7 @@ const OpenedAlert = ({selectedAlert , setSelectedAlert})=>{
                 </div>
                 <div className="p-4 bg-slate-800/50 rounded-lg">
                   <div className="text-xs text-slate-500 mb-1">AI Confidence</div>
-                  <div className="text-lg font-bold text-purple-400">{selectedAlert.confidence}%</div>
+                  <div className="text-lg font-bold text-purple-400">87%</div>
                 </div>
                 <div className="p-4 bg-slate-800/50 rounded-lg">
                   <div className="text-xs text-slate-500 mb-1">Category</div>
@@ -67,7 +67,7 @@ const OpenedAlert = ({selectedAlert , setSelectedAlert})=>{
                   <Brain className="w-4 h-4 text-purple-400" />
                   AI Summary
                 </h3>
-                <p className="text-slate-300 leading-relaxed">{selectedAlert.description}</p>
+                <p className="text-slate-300 leading-relaxed">{selectedAlert.description.en}</p>
               </div>
 
               <div>
@@ -91,7 +91,7 @@ const OpenedAlert = ({selectedAlert , setSelectedAlert})=>{
 
               <div className="flex gap-3">
                 <button className="flex-1 px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 rounded-lg font-semibold hover:shadow-lg transition-all flex items-center justify-center gap-2">
-                  <a href={selectedAlert.url}>
+                  <a href={selectedAlert.publisher.resource}>
                   <ExternalLink className="w-4 h-4" />
                   View Original Source
                   </a>
