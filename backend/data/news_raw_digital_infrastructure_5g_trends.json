@@ -1,137 +1,137 @@
 {
   "category": "digital infrastructure 5g trends",
-  "fetched_at": "2025-10-25T12:00:00.000Z",
+  "fetched_at": "2025-10-25T04:00:01.051Z",
   "total_results": 10,
   "articles": [
     {
       "source": {
         "id": null,
-        "name": "European Commission"
+        "name": "GlobeNewswire"
       },
-      "author": "EU Digital Strategy Team",
-      "title": "5G Observatory 2025: EU Achieves 94.3% Household Coverage, Digital Networks Act Planned",
-      "description": "The EU's 5G Observatory 2025 report reveals 94.3% household coverage placing Europe in top tier globally. Commission announces Digital Networks Act for end 2025 to establish unified regulatory framework for investment and security.",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/5g-observatory-2025",
-      "urlToImage": "https://digital-strategy.ec.europa.eu/sites/default/files/5g-observatory-2025-report.jpg",
-      "publishedAt": "2025-01-15T10:00:00Z",
-      "content": "The EU with 94.3% 5G household coverage at end 2024 is in top tier globally, slightly behind South Korea (100%), Japan (99.2%), and Norway (99%). The Commission announced plans to propose Digital Networks Act by end 2025 to establish unified regulatory framework addressing investment needs, level playing field, and enhanced security and resilience of digital infrastructures. European Commission and Smart Networks and Services Joint Undertaking allocated over €300 million additional funding to support advanced research and infrastructure."
+      "author": "Research and Markets",
+      "title": "Saudi Arabia Virtual Reality Market Trends and Growth Forecast Report 2025-2034, Competitive Analysis of Meta Platforms, Sony, Lenevo, 3D System, Samsung, HTC, Apple, and Eon Reality",
+      "description": "The Saudi Arabian VR market is poised for substantial growth due to its tech-savvy youth demographic and national digitization efforts. Key opportunities lie in media and entertainment, gaming, and software sectors, driven by government initiatives like Visio…",
+      "url": "https://www.globenewswire.com/news-release/2025/10/23/3172248/28124/en/Saudi-Arabia-Virtual-Reality-Market-Trends-and-Growth-Forecast-Report-2025-2034-Competitive-Analysis-of-Meta-Platforms-Sony-Lenevo-3D-System-Samsung-HTC-Apple-and-Eon-Reality.html",
+      "urlToImage": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+      "publishedAt": "2025-10-23T15:09:00Z",
+      "content": "Dublin, Oct. 23, 2025 (GLOBE NEWSWIRE) -- The \"Saudi Arabia Virtual Reality Market Forecast Trends - Market Size, Share, Growth Analysis Report (2025-2034)\" has been added to ResearchAndMarkets.com's… [+5157 chars]"
+    },
+    {
+      "source": {
+        "id": "financial-post",
+        "name": "Financial Post"
+      },
+      "author": "GlobeNewswire",
+      "title": "Rogers Communications Reports Third Quarter 2025 Results",
+      "description": "Rogers delivers industry-leading combined mobile phone and Internet net additions, best wireless customer loyalty in over two years, strong Wireless and Cable margins, and healthy revenue growth from Media operations Wireless financials and subscriber growth …",
+      "url": "https://financialpost.com/globe-newswire/rogers-communications-reports-third-quarter-2025-results",
+      "urlToImage": null,
+      "publishedAt": "2025-10-23T11:04:27Z",
+      "content": "RevenueThe 26% increase in revenue this quarter and 21% increase year to date were a result of:\r\n<ul><li>revenue from MLSE following the MLSE Transaction;</li><li>higher sports-related revenue due to… [+57812 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "World Economic Forum"
+        "name": "GlobeNewswire"
       },
-      "author": "Ericsson Executive",
-      "title": "Europe Can't Fall Further Behind on Digitalization and 5G Infrastructure Investment",
-      "description": "Europe's average investment in digital infrastructure is less than half of US investment. Average subscribers per operator in Europe is 5 million vs 107 million in US and 467 million in China, creating scale challenges.",
-      "url": "https://www.weforum.org/stories/2025/01/europe-digitalization-5g-broadband-infrastructure/",
-      "urlToImage": "https://www.weforum.org/images/europe-digital-gap-2025.jpg",
-      "publishedAt": "2025-01-09T09:00:00Z",
-      "content": "In Europe, average investment in digital infrastructure is less than half of investment made by US. For mobile operators, scale matters and EU policy has favoured market fragmentation. Average subscribers per operator in Europe is around 5 million compared to 107 million in US and 467 million in China. There are over 100 operators in Europe, most lacking scale to drive sufficient investment. Much of 5G in Europe today is deployed on low frequency bands without standalone functionality. European consumers sometimes see 5G symbol but experience is often equivalent to 4G."
+      "author": "Rogers Communications - Investor Relations",
+      "title": "Rogers Communications Reports Third Quarter 2025 Results",
+      "description": "Rogers delivers industry-leading combined mobile phone and Internet net additions, best wireless customer loyalty in over two years, strong Wireless and Cable margins, and healthy revenue growth from Media operations",
+      "url": "https://www.globenewswire.com/news-release/2025/10/23/3171902/0/en/Rogers-Communications-Reports-Third-Quarter-2025-Results.html",
+      "urlToImage": "https://ml.globenewswire.com/Resource/Download/34058489-2174-4656-ba18-19568244314c",
+      "publishedAt": "2025-10-23T11:00:00Z",
+      "content": "Rogers delivers industry-leading combined mobile phone and Internet net additions, best wireless customer loyalty in over two years, strong Wireless and Cable margins, and healthy revenue growth from… [+109501 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "European Commission"
+        "name": "GlobeNewswire"
       },
-      "author": "DG CONNECT",
-      "title": "Europe's 5G Strategy in Digital Decade: All Populated Areas to Get 5G by 2030",
-      "description": "Commission raises ambition level for 5G deployment. Target: all European households covered by Gigabit network by 2030, with all populated areas covered by 5G. Strategy aims to deploy minimum 10,000 climate neutral edge nodes.",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/5g-digital-decade",
-      "urlToImage": "https://digital-strategy.ec.europa.eu/sites/default/files/5g-digital-decade-strategy.jpg",
-      "publishedAt": "2025-02-20T11:30:00Z",
-      "content": "The Commission proposes to raise ambition at EU level regarding 5G deployment. It aims to ensure all European households are covered by Gigabit network by 2030 with all populated areas covered by 5G. Strategy also aims to deploy minimum 10,000 climate neutral, highly secure edge nodes. The Commission announced grant agreements totalling €128 million to support 31 new 5G infrastructure projects under Connecting Europe Facility. Commission opened fourth set of calls worth €323 million under CEF Digital programme."
+      "author": "Research and Markets",
+      "title": "Cyber Weapons Market Forecast Report 2025-2032: A $366+ Billion Opportunity - Geo-Political Tensions and Tech Innovations Propel the Cyber Weapons Market to New Heights",
+      "description": "The market presents opportunities in expanding applications due to geopolitical tensions and rising investments. Key growth areas include advanced tools using AI, cloud computing, and adaptive security frameworks. Demand is driven by government and industry s…",
+      "url": "https://www.globenewswire.com/news-release/2025/10/23/3171804/28124/en/Cyber-Weapons-Market-Forecast-Report-2025-2032-A-366-Billion-Opportunity-Geo-Political-Tensions-and-Tech-Innovations-Propel-the-Cyber-Weapons-Market-to-New-Heights.html",
+      "urlToImage": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+      "publishedAt": "2025-10-23T09:28:00Z",
+      "content": "Dublin, Oct. 23, 2025 (GLOBE NEWSWIRE) -- The \"Cyber Weapons Market - Global Forecast 2025-2032\" report has been added to ResearchAndMarkets.com's offering.\r\nThe cyber weapons market is evolving rapi… [+9117 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "AInvest"
+        "name": "GlobeNewswire"
       },
-      "author": "TrendPulse Finance",
-      "title": "5G Infrastructure in Europe: Sweden, Greece Lead with 75%+ Coverage While UK, Belgium Lag",
-      "description": "Europe's 5G landscape shows major disparity: Denmark, Sweden, Greece lead with 75%+ availability while UK, Belgium, Hungary trail under 50%. Policy execution drives difference, not geography.",
-      "url": "https://www.ainvest.com/news/5g-infrastructure-europe-navigating-policy-driven-opportunities-high-growth-markets-2507/",
-      "urlToImage": "https://www.ainvest.com/images/europe-5g-disparity-2025.jpg",
-      "publishedAt": "2025-07-20T12:55:00Z",
-      "content": "In 2025, Europe's 5G landscape is tale of two speeds: countries like Denmark, Sweden, Greece lead with 5G availability above 75%, while UK, Belgium, Hungary trail under 50%. Sweden mandated Telia and Tele2 invest in rural 5G as part of 700 MHz spectrum licenses, achieving 21.3% YoY increase in availability. Cosmote leads Greece's 5G achieving 50% population coverage. Spain's government invested €4.3 billion including €883 million for 2025 funding 7,000 new 5G sites in rural areas. Spain's Telefónica and MasOrange deploy 5G SA with 8% share in Q2 2025 far above EU average of 1.3%."
+      "author": "Research and Markets",
+      "title": "Next-Gen Cybersecurity Market Forecast to 2030 with Historical Analysis Since 2020 - Palo Alto Networks, CrowdStrike, and Fortinet Lead the $21+ Billion Industry",
+      "description": "Key drivers include increased IoT and cloud adoption, regulatory pressures, and advanced AI tools. Opportunities lie in zero-trust architectures, endpoint protection, and securing remote work environments. Key drivers include increased IoT and cloud adoption,…",
+      "url": "https://www.globenewswire.com/news-release/2025/10/23/3171800/28124/en/Next-Gen-Cybersecurity-Market-Forecast-to-2030-with-Historical-Analysis-Since-2020-Palo-Alto-Networks-CrowdStrike-and-Fortinet-Lead-the-21-Billion-Industry.html",
+      "urlToImage": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+      "publishedAt": "2025-10-23T09:23:00Z",
+      "content": "Dublin, Oct. 23, 2025 (GLOBE NEWSWIRE) -- The \"Next-generation Cybersecurity Market - Global Industry Size, Share, Trends, Opportunity, and Forecast, 2020-2030F\" has been added to ResearchAndMarkets.… [+9401 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "Polaris Market Research"
+        "name": "GlobeNewswire"
       },
-      "author": "Industry Research Team",
-      "title": "Europe Private 5G Network Market to Grow at 48.1% CAGR Through 2034, Germany Leads with 27.71% Share",
-      "description": "Europe Private 5G Network Market valued at USD 1.08 billion in 2024 projected to grow at CAGR of 48.1% from 2025 to 2034. Germany holds 27.71% market share driven by Industry 4.0 and manufacturing automation.",
-      "url": "https://www.polarismarketresearch.com/industry-analysis/europe-private-5g-network-market",
-      "urlToImage": "https://www.polarismarketresearch.com/images/europe-private-5g-2025.jpg",
-      "publishedAt": "2025-06-12T10:00:00Z",
-      "content": "Europe Private 5G Network Market size valued at USD 1.08 billion in 2024 and projected to grow at CAGR of 48.1% from 2025 to 2034. Germany held 27.71% market share in 2024 due to advanced industrial ecosystem and early adoption of digital transformation. UK market projected to witness significant CAGR of 48.5% from 2025 to 2034 driven by increasing adoption across healthcare, logistics, and smart city projects. Healthcare segment expected to record CAGR of 48.9% fueled by telemedicine, remote monitoring, and secure patient data transfer needs."
+      "author": "Research and Markets",
+      "title": "India $52.79 Bn Telecom Market 2025-2033 by Services (Voice Services, Data and Messaging Services, OTT and Pay-tv Services) Top States and Company Analysis",
+      "description": "India's telecom market is projected to soar from $52.79 billion in 2024 to $114.47 billion by 2033, growing at a CAGR of 8.89%. Key drivers include increased smartphone usage, favorable government policies, aggressive 5G pricing, and rising digital demand. Wi…",
+      "url": "https://www.globenewswire.com/news-release/2025/10/23/3171793/28124/en/India-52-79-Bn-Telecom-Market-2025-2033-by-Services-Voice-Services-Data-and-Messaging-Services-OTT-and-Pay-tv-Services-Top-States-and-Company-Analysis.html",
+      "urlToImage": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+      "publishedAt": "2025-10-23T09:14:00Z",
+      "content": "Dublin, Oct. 23, 2025 (GLOBE NEWSWIRE) -- The \"India Telecom Market Report by Services (Voice Services, Data and Messaging Services, OTT and Pay-tv Services) Top States and Company Analysis, 2025-203… [+10732 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "Market Data Forecast"
+        "name": "GlobeNewswire"
       },
-      "author": "Research Team",
-      "title": "Europe 5G Services Market to Reach $2.6 Trillion by 2033, Germany Holds 23.7% Share",
-      "description": "Europe 5G services market estimated at USD 63.66 billion in 2025 expected to reach USD 2,614.62 billion by 2033. Germany held 23.7% market share in 2024 driven by robust industrial base and early 5G adoption.",
-      "url": "https://www.marketdataforecast.com/market-reports/europe-5g-services-market",
-      "urlToImage": "https://www.marketdataforecast.com/images/europe-5g-market-2025.jpg",
-      "publishedAt": "2025-04-16T09:00:00Z",
-      "content": "Europe 5G services market size estimated at USD 63.66 billion in 2025 and expected to reach USD 2,614.62 billion by 2033. According to Ericsson's Mobility Report, 5G subscriptions in Europe projected to reach 230 million by 2025, accounting for nearly 40% of total mobile subscriptions. European Commission earmarked €150 billion for 5G infrastructure development as part of Digital Decade initiative. Germany held 23.7% of Europe 5G services market share in 2024. According to Capgemini, 60% of European manufacturers plan to adopt 5G-powered IoT solutions by 2025."
+      "author": "Research and Markets",
+      "title": "GCC $12.68 Bn Augmented Reality Market Share Analysis, Growth Trends and Forecast to 2033 Featuring Seiko Epson, Sony, Lenovo, Samsung, Alphabet, Apple, Microsoft, Sysmex",
+      "description": "The GCC Augmented Reality Market is projected to grow from US$ 1.01 billion in 2024 to US$ 12.68 billion by 2033, with a CAGR of 32.50% from 2025 to 2033. Key drivers include rising smartphone adoption, digital transformation investments, enhancements in gami…",
+      "url": "https://www.globenewswire.com/news-release/2025/10/23/3171784/28124/en/GCC-12-68-Bn-Augmented-Reality-Market-Share-Analysis-Growth-Trends-and-Forecast-to-2033-Featuring-Seiko-Epson-Sony-Lenovo-Samsung-Alphabet-Apple-Microsoft-Sysmex.html",
+      "urlToImage": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+      "publishedAt": "2025-10-23T09:08:00Z",
+      "content": "Dublin, Oct. 23, 2025 (GLOBE NEWSWIRE) -- The \"GCC Augmented Reality Market Size and Share Analysis - Growth Trends and Forecast Report 2025-2033\" report has been added to ResearchAndMarkets.com's of… [+10235 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "GSMA Europe"
+        "name": "GlobeNewswire"
       },
-      "author": "GSMA Mobile Economy Team",
-      "title": "GSMA Report: Europe to Hit 44% 5G Adoption by 2025, but Lags Behind Japan, US, South Korea",
-      "description": "By 2025 there will be 311 million 5G connections across Europe, 44% adoption rate. However European markets still lag behind global peers Japan, South Korea and US. Policy action needed for EU to achieve Digital Decade goals.",
-      "url": "https://www.gsma.com/about-us/regions/europe/news/the-future-of-5g-in-europe/",
-      "urlToImage": "https://www.gsma.com/images/europe-5g-adoption-2025.jpg",
-      "publishedAt": "2024-05-29T14:00:00Z",
-      "content": "GSMA Mobile Economy Europe 2022 report revealed policy action needed for EU to achieve Digital Decade goals. Report predicts by 2025 average adoption of 5G across Europe will hit 44%, with UK and Germany expected to have highest 5G adoption rates at 61% and 59% respectively. By 2025 there will be 311 million 5G connections across Europe. European markets still lag behind global peers such as Japan, South Korea and US. Financially sustainable mobile sector is key to delivery of innovative services and deployment of new networks."
+      "author": "Research and Markets",
+      "title": "Construction Cybersecurity Market Report 2025: Emerging Trends, Strategic Insights and Investment Prospects Through 2029 & 2034",
+      "description": "The construction cybersecurity market offers opportunities through the rise of smart city initiatives, increased government investment in resilient infrastructure, and growing 5G integration. Key trends include AI, blockchain, and IoT advancements, with North…",
+      "url": "https://www.globenewswire.com/news-release/2025/10/23/3171781/28124/en/Construction-Cybersecurity-Market-Report-2025-Emerging-Trends-Strategic-Insights-and-Investment-Prospects-Through-2029-2034.html",
+      "urlToImage": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+      "publishedAt": "2025-10-23T09:02:00Z",
+      "content": "Dublin, Oct. 23, 2025 (GLOBE NEWSWIRE) -- The \"Construction Cybersecurity Market Report 2025\" has been added to ResearchAndMarkets.com's offering.\r\nThe construction cybersecurity market is experienci… [+6278 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "European Commission"
+        "name": "GlobeNewswire"
       },
-      "author": "DG CONNECT",
-      "title": "5G Action Plan for Europe: €700 Million Investment Through Horizon 2020, Target 225 Billion Revenue by 2025",
-      "description": "Commission launched plan to boost EU efforts for deployment of 5G infrastructures in September 2016. European Commission committed over €700 million through Horizon 2020 Programme. Worldwide 5G revenues for mobile operators expected to reach €225 billion annually by 2025.",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/5g-action-plan",
-      "urlToImage": "https://digital-strategy.ec.europa.eu/sites/default/files/5g-action-plan-europe.jpg",
-      "publishedAt": "2024-11-08T10:00:00Z",
-      "content": "Very high-capacity networks like 5G will be key asset for Europe to compete in global market, with worldwide 5G revenues for mobile operators expected to reach €225 billion annually by 2025. Commission launched plan to boost EU efforts for deployment of 5G infrastructures in September 2016. European Commission committed public funding of more than €700 million through Horizon 2020 Programme. 5G should offer data connections above 10 Gigabits per second, latency below 5 milliseconds. EU 5G public-private partnership has put Europe in forefront of current research phase compared to other regions."
+      "author": "SNS Insider pvt ltd",
+      "title": "Origin Shielding Solutions Market Size to Reach USD 28.15 Billion by 2033 | SNS Insider",
+      "description": "Origin Shielding Solutions Market growth is driven by the rise of compact, high-frequency electronics needing EMI/RFI shielding, automotive electrification, 5G infrastructure build-out, and regulatory EMC demands. Origin Shielding Solutions Market growth is d…",
+      "url": "https://www.globenewswire.com/news-release/2025/10/23/3171750/0/en/Origin-Shielding-Solutions-Market-Size-to-Reach-USD-28-15-Billion-by-2033-SNS-Insider.html",
+      "urlToImage": "https://ml.globenewswire.com/Resource/Download/d6272c2e-d204-41b8-b545-a6e2e24f85c2",
+      "publishedAt": "2025-10-23T08:11:00Z",
+      "content": "Austin, Oct. 23, 2025 (GLOBE NEWSWIRE) -- Origin Shielding Solutions Market Size &amp; Growth Insights:\r\nAccording to the SNS Insider,The Origin Shielding Solutions Market size\r\n was valued at USD 16… [+7169 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "Ericsson"
+        "name": "GlobeNewswire"
       },
-      "author": "Ericsson Blog Team",
-      "title": "Europe Needs to Catch Up on Digitalization: Scale and Investment Gap vs US and China",
-      "description": "Europe's average investment in digital infrastructure less than half of US. Average subscribers per operator in Europe around 5 million vs 107 million in US and 467 million in China. Over 100 operators in Europe lacking scale.",
-      "url": "https://www.ericsson.com/en/blog/2025/1/europe-cant-afford-to-fall-further-behind-on-digitalization",
-      "urlToImage": "https://www.ericsson.com/images/europe-digital-gap-2025.jpg",
-      "publishedAt": "2025-01-09T11:00:00Z",
-      "content": "In era marked by AI, quantum computing, and augmented reality, potential for transformative change is unmatched. Global winners will be regions, countries making necessary investments in digital infrastructure. Recent reports by Enrico Letta and Mario Draghi gave insight into growing gap between Europe and other regions. In Europe, average investment in digital infrastructure is less than half of investment made by US. Average number of subscribers per operator in Europe around 5 million compared to 107 million in US and 467 million in China. Over 100 operators in Europe, most lacking scale."
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "European Commission"
-      },
-      "author": "State of Digital Decade Team",
-      "title": "State of Digital Decade 2025: EU Progress on Digital Infrastructure, Skills, and Public Services",
-      "description": "Commission's State of Digital Decade 2025 report assessed EU's progress along four target areas for digital transformation by 2030: digital infrastructure, digitalisation of businesses, digital skills, and digitalisation of public services.",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/2025-report-state-digital-decade",
-      "urlToImage": "https://digital-strategy.ec.europa.eu/sites/default/files/state-digital-decade-2025.jpg",
-      "publishedAt": "2025-09-18T09:00:00Z",
-      "content": "European Commission's State of Digital Decade 2025 report assessed EU's progress along four target areas for EU's digital transformation by 2030, highlighting achievements and gaps in digital infrastructure, digitalisation of businesses, digital skills, and digitalisation of public services. Commission seeking views on how to tackle barriers for cross-border business operations, boost innovation and increase investment in European electronic communications sector. Commission launched public consultation on new methodology to calculate quality of service of 5G connectivity."
+      "author": "SNS Insider pvt ltd",
+      "title": "Online Gaming Market to Hit USD 281.45 Billion by 2033, Driven by 5G Expansion and Immersive Gaming Technologies | Research by SNS Insider",
+      "description": "The Online Gaming market is surging as 5G rollout, AR/VR integration, and the rise of cloud gaming redefine interactive entertainment and attract a broader, multi-generational player base worldwide. The Online Gaming market is surging as 5G rollout, AR/VR int…",
+      "url": "https://www.globenewswire.com/news-release/2025/10/23/3171705/0/en/Online-Gaming-Market-to-Hit-USD-281-45-Billion-by-2033-Driven-by-5G-Expansion-and-Immersive-Gaming-Technologies-Research-by-SNS-Insider.html",
+      "urlToImage": "https://ml.globenewswire.com/Resource/Download/d6272c2e-d204-41b8-b545-a6e2e24f85c2",
+      "publishedAt": "2025-10-23T06:17:00Z",
+      "content": "Austin, Oct. 23, 2025 (GLOBE NEWSWIRE) -- The Online Gaming Market\r\n size was valued at USD 117.52 Billion in 2025E and is expected to reach USD 281.45 Billion by 2033, expanding at a CAGR of 11.57% … [+8077 chars]"
     }
   ]
 }
