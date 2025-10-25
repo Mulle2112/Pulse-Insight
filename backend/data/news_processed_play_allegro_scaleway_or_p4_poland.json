@@ -1,0 +1,107 @@
+{
+  "summary": "Poland’s digital landscape is seeing a major push for sovereignty as Play teams up with French cloud specialist Scaleway to launch a locally‑controlled cloud platform, signaling a strategic shift away from US hyperscalers. In parallel, Play appoints Ken Campbell as CEO, underscoring leadership renewal in the telecom sector. E‑commerce giant Allegro is expanding its logistics footprint with 2,500 new parcel lockers and reporting solid financial performance in Q1 and Q2, highlighting continued market dominance amid rising competition. Meanwhile, a Mordor Intelligence report forecasts the Polish telecom market to reach $8.44 bn in 2025 and grow to $10.30 bn by 2030, outlining growth prospects for incumbents such as Orange Polska, Play, and T‑Mobile. These developments collectively illustrate accelerating investment in infrastructure, competitive market dynamics, and a focus on digital sovereignty across Poland.",
+  "news": [
+    {
+      "id": 1,
+      "category": "Telecom & Cloud",
+      "title": "Play and Scaleway partner to give Poland sovereign cloud",
+      "tags": [
+        "Sovereign Cloud",
+        "Infrastructure",
+        "Digital Sovereignty",
+        "Partnership",
+        "Cloud"
+      ],
+      "priority": "high",
+      "summary": "Polish mobile operator Play and French cloud provider Scaleway announced a strategic partnership to build a sovereign cloud service in Poland, aiming to create a European alternative to US hyperscalers and strengthen digital independence.",
+      "sourceUrl": "https://www.mobileeurope.co.uk/play-and-scaleway-partner-to-give-poland-sovereign-cloud/",
+      "sourceName": "Mobile Europe",
+      "publish_date": "2025-04-24"
+    },
+    {
+      "id": 2,
+      "category": "Telecom",
+      "title": "PMP Strategy partner Ken Campbell appointed CEO of Polish telecom group Play",
+      "tags": [
+        "Leadership",
+        "Management",
+        "Play",
+        "Telecom",
+        "Executive Appointment"
+      ],
+      "priority": "medium",
+      "summary": "Ken Campbell, a partner at PMP Strategy in London with over 25 years of telecom experience, has been named CEO of Play Communications, marking a significant leadership transition for the Polish operator.",
+      "sourceUrl": "https://www.consultancy.eu/news/10755/pmp-strategy-partner-ken-campbell-appointed-ceo-of-polish-telcom-group-play",
+      "sourceName": "Consultancy.eu",
+      "publish_date": "2025-10-08"
+    },
+    {
+      "id": 3,
+      "category": "E-commerce",
+      "title": "E-commerce firm Allegro plans to add 2,500 parcel lockers in Poland in 2025",
+      "tags": [
+        "Parcel Lockers",
+        "Logistics",
+        "Infrastructure",
+        "Poland",
+        "E‑commerce"
+      ],
+      "priority": "medium",
+      "summary": "Allegro will expand its parcel‑locker network by 2,500 units across Poland in 2025, aiming to increase the share of parcels delivered through its own managed service and boost last‑mile efficiency.",
+      "sourceUrl": "https://finance.yahoo.com/news/e-commerce-firm-allegro-plans-095742109.html",
+      "sourceName": "Yahoo Finance",
+      "publish_date": "2025-03-13"
+    },
+    {
+      "id": 4,
+      "category": "E-commerce",
+      "title": "Poland's Allegro confirms outlook as Q1 earnings rise",
+      "tags": [
+        "Earnings",
+        "Financials",
+        "Growth",
+        "Market",
+        "Poland"
+      ],
+      "priority": "medium",
+      "summary": "Allegro reported a near‑5% increase in domestic Q1 earnings and reaffirmed its full‑year outlook, underscoring resilience against rising competition from platforms such as Temu.",
+      "sourceUrl": "https://finance.yahoo.com/news/polands-allegro-confirms-outlook-q1-040500323.html",
+      "sourceName": "Yahoo Finance",
+      "publish_date": "2025-05-22"
+    },
+    {
+      "id": 5,
+      "category": "E-commerce",
+      "title": "Allegro Q2 2025: Solid growth anchored in Polish market",
+      "tags": [
+        "Revenue",
+        "EBITDA",
+        "Growth",
+        "Market",
+        "Poland"
+      ],
+      "priority": "medium",
+      "summary": "In Q2 2025 Allegro posted a 10.9% year‑on‑year revenue rise and a 20.1% increase in adjusted EBITDA, confirming strong momentum driven by its dominant position in the Polish marketplace.",
+      "sourceUrl": "https://aimgroup.com/2025/09/18/allegro-q2-2025-solid-growth-anchored-in-polish-market/",
+      "sourceName": "AIM Group",
+      "publish_date": "2025-09-18"
+    },
+    {
+      "id": 6,
+      "category": "Market Report",
+      "title": "Poland Telecom Market - Size, Operators & Share 2025 - 2030",
+      "tags": [
+        "Market Size",
+        "Forecast",
+        "Telecom",
+        "Poland",
+        "CAGR"
+      ],
+      "priority": "medium",
+      "summary": "Mordor Intelligence projects the Polish telecom market to reach $8.44 bn in 2025 and grow at a 4.06% CAGR to $10.30 bn by 2030, highlighting key players such as Orange Polska, Play, T‑Mobile Polska, and Polkomtel.",
+      "sourceUrl": "https://www.mordorintelligence.com/industry-reports/poland-telecom-market",
+      "sourceName": "Mordor Intelligence",
+      "publish_date": "2025-08-20"
+    }
+  ]
+}

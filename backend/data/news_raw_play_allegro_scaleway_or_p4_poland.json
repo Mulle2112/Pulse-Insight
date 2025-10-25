@@ -1,0 +1,84 @@
+{
+  "category": "play allegro scaleway or p4 poland",
+  "fetched_at": "2025-10-25T12:00:00.000Z",
+  "total_results": 10,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Mobile Europe"
+      },
+      "author": "Simon Dux",
+      "title": "Play and Scaleway partner to give Poland sovereign cloud",
+      "description": "Iliad CEO Thomas Reynaud is making good his push to create a new sovereign 'made in Europe' competitor to the US hyperscalers as its group companies, Polish operator Play and cloud services specialist Scaleway announced a strategic partnership.",
+      "url": "https://www.mobileeurope.co.uk/play-and-scaleway-partner-to-give-poland-sovereign-cloud/",
+      "urlToImage": "https://www.mobileeurope.co.uk/wp-content/uploads/2025/04/play-scaleway-partnership.jpg",
+      "publishedAt": "2025-04-24T10:30:00Z",
+      "content": "Play Business Solutions customers will now have access to hybrid cloud solutions and AI and data processing tools, including on-demand GPU servers located in data centres in Warsaw and Paris. The partnership aims to offer Polish businesses a competitive and trustworthy alternative to American and Asian solutions."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Consultancy.eu"
+      },
+      "author": "Consultancy Team",
+      "title": "PMP Strategy partner Ken Campbell appointed CEO of Polish telecom group Play",
+      "description": "Currently a partner at PMP Strategy in its London office, Ken Campbell brings over 25 years of experience in the telecommunications industry to the role of CEO at Play Communications.",
+      "url": "https://www.consultancy.eu/news/10755/pmp-strategy-partner-ken-campbell-appointed-ceo-of-polish-telcom-group-play",
+      "urlToImage": "https://www.consultancy.eu/images/news/ken-campbell-play.jpg",
+      "publishedAt": "2025-10-08T09:00:00Z",
+      "content": "Play was founded in 2006 and has since grown into one of the largest mobile operators in Poland with 16 million customers (market share of around 25%). In 2022, the company acquired UPC in Poland, marking its entry into the fixed infrastructure segment."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Finance"
+      },
+      "author": "Reuters",
+      "title": "E-commerce firm Allegro plans to add 2,500 parcel lockers in Poland in 2025",
+      "description": "E-commerce firm Allegro plans to expand its parcel locker network by 2,500 units in its home market Poland this year, as it focuses on increasing the share of parcels delivered through the service it manages.",
+      "url": "https://finance.yahoo.com/news/e-commerce-firm-allegro-plans-095742109.html",
+      "urlToImage": "https://s.yimg.com/ny/api/res/1.2/allegro-parcel-lockers.jpg",
+      "publishedAt": "2025-03-13T09:57:00Z",
+      "content": "Allegro's delivery costs rose 22.9% to 2.84 billion zlotys ($736 million) in 2024. It has in recent years been increasing the share of co-financing with merchants under its loyalty programme and rolled out its own parcel lockers. The company added more than 1,000 lockers in Poland last year, exceeding 4,500 in total."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Finance"
+      },
+      "author": "Reuters",
+      "title": "Poland's Allegro confirms outlook as Q1 earnings rise",
+      "description": "Allegro reported a nearly 5% rise in its domestic first-quarter earnings and confirmed its full-year outlook on Thursday, as Poland's leading e-commerce platform fends off competition from the likes of Temu.",
+      "url": "https://finance.yahoo.com/news/polands-allegro-confirms-outlook-q1-040500323.html",
+      "urlToImage": "https://s.yimg.com/ny/api/res/1.2/allegro-q1-2025.jpg",
+      "publishedAt": "2025-05-22T04:05:00Z",
+      "content": "Allegro, which runs third-party marketplace platforms also in the Czech Republic, Slovakia and Hungary, said it had 21 million active buyers across the group, a 5.4% rise from a year earlier, including nearly 6 million outside of Poland. Adjusted core earnings (EBITDA) in Allegro's home market were 859.4 million zlotys."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AIM Group"
+      },
+      "author": "AIM Group Research",
+      "title": "Allegro Q2 2025: Solid growth anchored in Polish market",
+      "description": "Allegro, the leader in b-to-c and e-commerce marketplaces in Poland, saw revenue increase by 10.9% year on year in Q2 2025, while its adjusted EBITDA grew by 20.1%.",
+      "url": "https://aimgroup.com/2025/09/18/allegro-q2-2025-solid-growth-anchored-in-polish-market/",
+      "urlToImage": "https://aimgroup.com/wp-content/uploads/allegro-q2-growth.jpg",
+      "publishedAt": "2025-09-18T10:00:00Z",
+      "content": "Allegro's GMV reached PLN32.7 billion ($9.1 billion U.S.), up 8.5% y-o-y, with the number active buyers reaching 15.2 million in Poland and 5.9 million internationally in H1 2025. Polish margin rose 0.24% to 6.27% and leverage dropped 0.32% to 0.72x Adjusted EBITDA."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mordor Intelligence"
+      },
+      "author": "Market Research Team",
+      "title": "Poland Telecom Market - Size, Operators & Share 2025 - 2030",
+      "description": "The Poland Telecom Market is expected to reach USD 8.44 billion in 2025 and grow at a CAGR of 4.06% to reach USD 10.30 billion by 2030. Orange Polska SA, Play Communications S.A, T-Mobile Polska S.A. and Polkomtel Sp. z o.o. are the major companies.",
+      "url": "https://www.mordorintelligence.com/industry-reports/poland-telecom-market",
+      "urlToImage": "https://www.mordorintelligence.com/images/poland-telecom-2025.jpg",
+      "publishedAt": "2025-08-20T12:00:00Z",
+      "content": "T-Mobile leads subscriber additions, reaching 12.95 million customers by March 2025. Play Communications accepted Iliad Group's full-buyout offer in June 2024, combining global procurement leverage with local brand recognition. National Broadband Plan 2025 targets universal 100 Mbps downlink."
+    }]
+}

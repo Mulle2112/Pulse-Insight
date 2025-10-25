@@ -1,0 +1,39 @@
+{
+  "summary": "Europe is witnessing a sharp clash over the EU's proposed \"Chat Control\" legislation that would mandate scanning of private messages, even within encrypted apps. Germany has publicly pledged to block the measure, citing civil‑society pressure and fundamental privacy concerns, positioning the country as a key obstacle to the rollout. Meanwhile, the European Commission continues to push the directive, arguing it is essential for combating child sexual abuse material online. The debate highlights the tension between security objectives and digital rights, and could set a precedent for future AI‑driven content‑moderation tools across the continent, affecting telecom operators, messaging platforms, and the broader digital infrastructure.",
+  "news": [
+    {
+      "id": 1,
+      "category": "Regulation",
+      "title": "Germany slams brakes on EU's Chat Control device‑scanning snoopfest",
+      "tags": [
+        "Privacy",
+        "Regulation",
+        "AI",
+        "ChatControl",
+        "Telecommunications"
+      ],
+      "priority": "high",
+      "summary": "Berlin announced it will actively oppose the EU's \"Chat Control\" proposal that would require scanning of all private messages, including those in encrypted apps. The move follows intense lobbying from NGOs and industry groups and could derail the legislation across the bloc.",
+      "sourceUrl": "https://www.theregister.com/2025/10/08/germany_chat_control_opposition/",
+      "sourceName": "Theregister.com",
+      "publish_date": "2025-10-08"
+    },
+    {
+      "id": 3,
+      "category": "Regulation",
+      "title": "ChatControl: EU wants to scan all private messages, even in encrypted apps",
+      "tags": [
+        "Privacy",
+        "Regulation",
+        "AI",
+        "ChatControl",
+        "DigitalInfrastructure"
+      ],
+      "priority": "medium",
+      "summary": "The European Commission is advancing a draft law that would obligate service providers to scan user communications for illegal content, regardless of encryption. Proponents argue it is needed to combat child sexual abuse, while critics warn of massive privacy infringements and technical challenges.",
+      "sourceUrl": "https://metalhearf.fr/posts/chatcontrol-wants-your-private-messages/",
+      "sourceName": "Metalhearf.fr",
+      "publish_date": "2025-09-25"
+    }
+  ]
+}
