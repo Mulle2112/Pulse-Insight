@@ -54,7 +54,7 @@ export default function Regulations() {
           />
         </div>
 
-        <div className="relative">
+        {/* <div className="relative">
           <select
             value={filterCategory}
             onChange={(e) => setFilterCategory(e.target.value)}
@@ -75,7 +75,7 @@ export default function Regulations() {
             </option>
           </select>
           <ChevronDown className="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" />
-        </div>
+        </div> */}
       </div>
 
       {loading && <h6>⏳ Waiting for data...</h6>}
