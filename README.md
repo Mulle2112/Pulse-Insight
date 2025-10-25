@@ -80,14 +80,26 @@ Future versions will add:
 ---
 
 ## Installation & Setup
-1️⃣ Clone the repository
-git clone https://github.com/yourusername/news-intelligence-platform.git
-cd news-intelligence-platform/backend
+Clone the repository
+git clone https://github.com/ziadkaroune/smartTracker-project
 
-2️⃣ Install dependencies
+### frontend
+cd smartTracker-project/frontend
+```
 npm install
+npm run dev
 
-3️⃣ Create your .env file
+```
+# Server Port ( front end )
+PORT=5173 (vite default port config )
+
+#### backend
+```
+cd smartTracker-project/backend
+Install dependencies  ...
+npm install
+```
+Create your .env file
 ```
 # AI Model (Scaleway)
 SCALEWAY_API_KEY=your-scaleway-api-key
@@ -95,14 +107,12 @@ SCALEWAY_API_KEY=your-scaleway-api-key
 NEWS_API_URL=https://newsapi.org/v2/everything
 NEWS_API_KEY=your-newsapi-key
 ```
-
-# Server Port
+# Server Port ( backend )
 PORT=3000
 
 #### 1 - Run the cron job to fetch news
 ```
 node cronFetchNews.js
-
 ```
 - This script automatically fetches the latest articles for predefined categories and saves them into /data.
 
@@ -122,7 +132,6 @@ Request:
 {
   "category": "AI regulation data privacy Poland EU"
 }
-
 
 Response:
 
@@ -144,37 +153,18 @@ Response:
 
 The current MVP tracks these focus areas:
 
-Category	Description
 🇵🇱 5G Network & Fiber Broadband in Poland	Market developments, infrastructure investments.
 🇪🇺 AI Regulation & Data Privacy (Poland + EU)	Legislative updates and compliance trends.
 🌐 Digital Infrastructure & 5G Trends	Global and regional tech infrastructure changes.
 🏢 Play / Allegro / Scaleway / P4 Poland	Corporate activities, mergers, and strategic shifts.
 
-🧩 New categories can be easily added in cronFetchNews.js.
+## New categories can be easily added in cronFetchNews.js.
 
-💼 Business Applications
-Use Case	Description
-📡 Telecom Operators	Track infrastructure projects, competition, and regulatory risks.
-💰 Investors & Analysts	Identify early signals of policy change and market disruption.
-🧠 Corporate Intelligence Teams	Summarize emerging EU regulations in real time.
-🤝 Sales & Partnerships	Connect with Salesforce to receive account-based insights.
-🧾 Public Affairs / Policy Teams	Automate daily briefings and monitor critical legislation.
-🔔 Crisis Monitoring	Receive high-priority alerts for impactful news events.
-🛠️ Tech Stack
-Layer	Technology
-🧠 AI Model	Scaleway GPT-OSS-120B
-🌐 Backend API	Node.js + Express
-📰 News Fetcher	Axios + NewsAPI
-🕒 Scheduling	Node-Cron
-💾 Storage	Local JSON (/data)
-📤 Integrations	Salesforce, Slack, Email, Webhooks
-🔮 Roadmap
-
-✅ MVP – Core AI summarization & category tracking
-🟨 Phase 2 – Email & Slack alert automation
-🟩 Phase 3 – Salesforce CRM & BI dashboard integration
-🟦 Phase 4 – Frontend dashboard (Next.js + Recharts)
-🟥 Phase 5 – Multi-language EU coverage (EN, PL, DE, FR)
+MVP – Core AI summarization & category tracking \
+- Phase 2 – Email & Slack alert automation \
+- Phase 3 – Salesforce CRM & BI dashboard integration  \
+- Phase 4 – Frontend dashboard (Next.js + Recharts) \
+- phase 5 – Multi-language EU coverage (EN, PL, DE, FR) \
 
 🧩 Example Output (High-Level Summary)
 {
